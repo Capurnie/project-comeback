@@ -1,12 +1,12 @@
 {
-  "name": "Project Comeback \u2014 Indoor Soccer",
+  "name": "Project Comeback — Indoor Soccer",
   "short_name": "Comeback",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#101923",
-  "theme_color": "#101923",
+  "background_color": "#170d2c",
+  "theme_color": "#170d2c",
   "icons": [
     {
       "src": "icon-192.png",
